@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description">
+  <title id="title">Arquitectura del microservicio de clientes en AWS</title>
+  <desc id="description">El usuario accede al balanceador de carga, que dirige el tráfico al servicio ECS Fargate. ECS obtiene la imagen desde ECR y se conecta a Amazon RDS MariaDB.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#163a5f"/>
+    </marker>
+    <style>
+      .title { font: 700 28px Arial, sans-serif; fill: #163a5f; }
+      .label { font: 700 20px Arial, sans-serif; fill: #163a5f; }
+      .detail { font: 16px Arial, sans-serif; fill: #1f1f1f; }
+      .node { fill: #eaf2f8; stroke: #163a5f; stroke-width: 3; }
+      .arrow { fill: none; stroke: #163a5f; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="480" fill="#f7fafc"/>
+  <text x="600" y="58" text-anchor="middle" class="title">Microservicio de clientes · AWS</text>
+
+  <rect x="35" y="150" width="190" height="110" rx="8" class="node"/>
+  <text x="130" y="194" text-anchor="middle" class="label">Usuario</text>
+  <text x="130" y="224" text-anchor="middle" class="detail">API / Swagger UI</text>
+
+  <rect x="270" y="150" width="190" height="110" rx="8" class="node"/>
+  <text x="365" y="194" text-anchor="middle" class="label">Load Balancer</text>
+  <text x="365" y="224" text-anchor="middle" class="detail">Application Load Balancer</text>
+
+  <rect x="505" y="150" width="165" height="110" rx="8" class="node"/>
+  <text x="587" y="194" text-anchor="middle" class="label">Target Group</text>
+  <text x="587" y="224" text-anchor="middle" class="detail">Tráfico al servicio</text>
+
+  <rect x="715" y="150" width="200" height="110" rx="8" class="node"/>
+  <text x="815" y="194" text-anchor="middle" class="label">ECS Fargate</text>
+  <text x="815" y="224" text-anchor="middle" class="detail">Microservicio Spring Boot</text>
+
+  <rect x="960" y="150" width="205" height="110" rx="8" class="node"/>
+  <text x="1062" y="194" text-anchor="middle" class="label">Amazon RDS</text>
+  <text x="1062" y="224" text-anchor="middle" class="detail">MariaDB</text>
+
+  <path d="M225 205 H265" class="arrow"/>
+  <path d="M460 205 H500" class="arrow"/>
+  <path d="M670 205 H710" class="arrow"/>
+  <path d="M915 205 H955" class="arrow"/>
+
+  <rect x="715" y="330" width="200" height="80" rx="8" class="node"/>
+  <text x="815" y="365" text-anchor="middle" class="label">Amazon ECR</text>
+  <text x="815" y="390" text-anchor="middle" class="detail">Imagen Docker</text>
+  <path d="M815 325 V265" class="arrow"/>
+
+  <text x="600" y="455" text-anchor="middle" class="detail">Práctica universitaria; los recursos temporales se eliminaron al finalizar.</text>
+</svg>

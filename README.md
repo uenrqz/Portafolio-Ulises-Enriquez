@@ -1,18 +1,16 @@
-# Portafolio Ulises Enriquez
+# Portafolio Ulises Enríquez
 
-Este proyecto es un portafolio personal desarrollado como una página web estática con HTML, Bootstrap y estilos personalizados en CSS/SCSS. Su objetivo es presentar información profesional, habilidades, intereses, proyectos y una visión general del perfil de Ulises Enriquez en una interfaz clara y adaptable a distintos tamaños de pantalla.
+Portafolio personal estático desarrollado con HTML, Bootstrap y CSS personalizado. Presenta el perfil profesional, proyectos, habilidades y formas de contacto de Ulises Enríquez en una interfaz adaptable a distintos tamaños de pantalla.
 
 ## Objetivo del proyecto
 
-El objetivo principal es mostrar una presentación profesional organizada y visualmente consistente, donde se concentran:
+El sitio organiza la información en estas secciones:
 
-- Una introducción personal.
-- La biografía del autor.
-- Habilidades técnicas, herramientas y soft skills.
-- Proyectos y pasatiempos.
-- Una visión profesional a futuro.
-
-La página está pensada como una vitrina personal para uso académico y profesional.
+- Inicio y perfil.
+- Proyectos de backend, cloud, bases de datos e IA aplicada.
+- Habilidades y herramientas.
+- Sobre mí.
+- Contacto.
 
 ## Cómo ejecutar la página
 
@@ -22,24 +20,21 @@ No requiere instalación ni compilación para visualizarse.
 2. Abre el archivo `index.html` en el navegador.
 3. También puedes usar la extensión Live Server para levantar la página en local con recarga automática.
 
-Si realizas cambios en los archivos SCSS, recompila los estilos hacia `assets/css/style.css` para que los cambios se reflejen en la página.
+Los estilos activos se encuentran en `assets/css/style.css`. La carpeta `assets/scss/` contiene archivos fuente vacíos; por eso, realiza los cambios de estilo directamente en el CSS hasta que se configure una fuente SCSS compilable.
 
 ## Componentes de Bootstrap utilizados
 
-El proyecto utiliza varios componentes y utilidades de Bootstrap 5, entre ellos:
+El proyecto utiliza Bootstrap 5.3.3 y Bootstrap Icons 1.13.1 mediante CDN. Entre sus componentes y utilidades están:
 
 - `navbar` y `navbar-toggler` para la navegación superior fija.
 - `collapse` para el menú desplegable en pantallas pequeñas.
 - `container`, `row` y `col-*` para la estructura responsiva.
 - `card`, `card-body` y `card-header` para la presentación de secciones y contenido.
-- `badge` para etiquetar niveles de habilidad e idiomas.
 - Utilidades como `d-flex`, `justify-content-center`, `align-items-center`, `text-center`, `ms-auto`, `gap-*`, `py-*`, `mb-*`, `rounded`, `bg-dark`, `text-white` e `img-fluid`.
-
-Además, se integran Bootstrap Icons mediante CDN para complementar la interfaz.
 
 ## Elementos personalizados mediante CSS
 
-Los estilos propios se concentran en `assets/css/style.css` y en la estructura SCSS del proyecto. Entre los elementos personalizados destacan:
+Los estilos propios se concentran en `assets/css/style.css`. Entre los elementos personalizados destacan:
 
 - Variables CSS con la paleta de colores y la tipografía base.
 - Fondo general y comportamiento de desplazamiento suave.
@@ -48,7 +43,8 @@ Los estilos propios se concentran en `assets/css/style.css` y en la estructura S
 - Secciones con fondo alterno y separación visual clara.
 - Tipografía de títulos, subtítulos y texto secundario.
 - Ajustes para imágenes de perfil y tarjetas de proyectos con `object-fit: cover`.
-- Pie de página fijo y con prioridad visual sobre otros fondos.
+- Desplazamiento suave con margen para la navegación fija y soporte para `prefers-reduced-motion`.
+- Pie de página en el flujo normal del documento.
 - Estilo personalizado para enlaces azules y efectos hover.
 
 ## Decisiones de diseño
@@ -59,14 +55,14 @@ Durante el desarrollo se tomaron estas decisiones principales:
 - Mantener una paleta sobria basada en azules oscuros, blancos y grises para dar una apariencia profesional.
 - Combinar Bootstrap con estilos propios para conservar la rapidez del framework sin perder identidad visual.
 - Priorizar el diseño responsive para que el contenido se adapte bien en móvil, tableta y escritorio.
-- Usar cards y bloques de contenido independientes para facilitar la exploración del portafolio.
-- Dar protagonismo al contenido personal y profesional, evitando elementos decorativos innecesarios.
+- Usar tarjetas para presentar proyectos con su problema, solución y tecnologías principales.
+- Mantener la paleta azul, los bordes definidos y la identidad visual del portafolio.
 
 ## Estructura general
 
 - `index.html`: estructura principal de la página.
-- `assets/css/style.css`: estilos personalizados ya compilados.
-- `assets/scss/`: archivos fuente de estilos organizados por secciones y componentes.
+- `assets/css/style.css`: estilos personalizados activos.
+- `assets/scss/`: estructura fuente vacía, sin proceso de compilación configurado.
 - `assets/img/`: recursos visuales del portafolio.
 
 

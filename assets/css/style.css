@@ -1,9 +1,6 @@
 
 
 
-/* import para iconos de bootstrap */
-@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
-
 /* Variables de color y tipografía */
 :root {
   --color-primary: #1f4e79;
@@ -27,6 +24,10 @@
 /* Estilos generales */
 html {
   scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 5.5rem;
 }
 
 /* Estilos para el cuerpo y elementos principales */
@@ -137,6 +138,40 @@ a {
   border-right: 2px solid var(--color-border);
 }
 
+.hero-profile {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 2px solid var(--color-border);
+}
+
+.project-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-image {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.project-image.project-diagram {
+  height: auto;
+  max-height: 260px;
+  object-fit: contain;
+  padding: 1rem;
+  background: var(--color-bg);
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
 /* Estilos para botones primarios y sus estados */
 .btn-primary {
   background: var(--color-primary-dark) !important;
@@ -195,6 +230,10 @@ footer {
   border-top: 2px solid var(--color-border);
 }
 
+footer a {
+  color: var(--color-white);
+}
+
 @media (max-width: 767.98px) {
   body {
     padding-top: 64px;
@@ -204,29 +243,28 @@ footer {
     border-right: 0;
     border-bottom: 2px solid var(--color-border);
   }
+
+  .project-image {
+    height: 200px;
+  }
 }
-/* Estilos para el pie de página y su posición */
+
 footer {
-  position: sticky;
-  bottom: 0;
-  z-index: 10; /* Para que esté sobre el fondo Grid Scan */
+  position: relative;
+  z-index: 1;
   width: 100%;
 }
 
-/* En style.css */
 .link-azul {
-  color: #0948a8 !important; /* Azul Bootstrap */
-  /* o cualquier otro tono: #007bff, #1a73e8, #3b82f6, etc. */
+  color: #0948a8 !important;
 }
 
-/* Efecto hover para el enlace azul */
 .link-azul:hover {
-  color: #0a58ca !important; /* Azul más oscuro al pasar el mouse */
+  color: #0a58ca !important;
 }
 
-/* Ajuste de altura y recorte de imágenes en tarjetas */
-.card-img-top,
-.card-img {
-  height: 450px;          /* Ajusta este valor según prefieras */
-  object-fit: cover;      /* Recorta la imagen para llenar el espacio sin deformarla */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
